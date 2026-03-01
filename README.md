@@ -4,7 +4,7 @@
 
 A portfolio project demonstrating production ML systems: Kafka streaming, Spark feature engineering, Cassandra storage, PyTorch forecasting, FAISS/Elasticsearch hybrid search, and anomaly detection with root-cause analysis.
 
----
+
 
 ---
 
