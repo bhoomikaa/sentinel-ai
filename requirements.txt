@@ -1,0 +1,37 @@
+# Sentinel AI — Python dependencies
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+pydantic>=2.5.0
+
+# Kafka
+confluent-kafka>=2.3.0
+
+# Cassandra
+cassandra-driver>=3.28.0
+
+# Spark (for local development — use Docker for full Spark)
+# pyspark>=3.5.0
+
+# ML models
+torch>=2.0.0
+scikit-learn>=1.3.0
+
+# Search
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.0
+elasticsearch>=8.0.0
+
+# Optimization
+optuna>=3.5.0
+onnxruntime>=1.16.0
+
+# MLflow
+mlflow>=2.9.0
+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Data
+pyarrow>=14.0.0
