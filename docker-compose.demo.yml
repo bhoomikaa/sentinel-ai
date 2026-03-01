@@ -1,0 +1,29 @@
+# Minimal demo — API + Dashboard only (simulated data, no Kafka/Cassandra/ES)
+# Use: docker compose -f docker-compose.demo.yml up -d
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: serving/api/Dockerfile
+    container_name: sentinel-api
+    ports:
+      - "8000:8000"
+    networks:
+      - sentinel-net
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: dashboard/Dockerfile
+    container_name: sentinel-dashboard
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+    networks:
+      - sentinel-net
+
+networks:
+  sentinel-net:
+    driver: bridge
