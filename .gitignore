@@ -1,0 +1,55 @@
+# Data
+data/raw/
+data/processed/
+*.parquet
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Models
+*.mar
+*.onnx
+*.pt
+*.pth
+models/embeddings/*.index
+models/embeddings/*.pkl
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Node
+node_modules/
+dashboard/dist/
+dashboard/build/
+.env.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Environment
+.env
+!.env.example
